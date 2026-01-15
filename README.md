@@ -32,18 +32,18 @@ This project was developed to practice and demonstrate:
 
 ## 📁 Project Structure
 
-flashcards-app/
-│
-├── main.py # Application logic and UI
-├── data/
-│ ├── french_words.csv # Original vocabulary dataset
-│ └── words_to_learn.csv # Progress file (auto-generated)
-├── images/
-│ ├── card_front.png
-│ ├── card_back.png
-│ ├── right.png
-│ └── wrong.png
-└── README.md
+flashcards-app/   
+│   
+├── main.py # Application logic and UI   
+├── data/   
+│ ├── french_words.csv # Original vocabulary dataset   
+│ └── words_to_learn.csv # Progress file (auto-generated)   
+├── images/   
+│ ├── card_front.png   
+│ ├── card_back.png   
+│ ├── right.png   
+│ └── wrong.png   
+└── README.md   
 
 ---
 
