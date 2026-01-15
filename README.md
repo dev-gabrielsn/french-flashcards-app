@@ -6,6 +6,11 @@ The application uses a graphical interface to display flashcards and automatical
 
 ---
 
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/5611232b-bf4f-4266-80c9-59d05c457aea" style="height:300px;">
+</p>
+
+
 ## 🎯 Project Purpose
 
 This project was developed to practice and demonstrate:
